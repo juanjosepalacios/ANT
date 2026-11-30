@@ -19,7 +19,7 @@
 </style>
 </head>
 <body>
-<header><nav aria-label="Main navigation" class="wrap"><a class="brand" href="./">ANT<span aria-hidden="true" style="color:#8faaa0">.</span></a><div class="navlinks"><a href="#codes">Code</a><a href="#gaussian09">Gaussian09</a><a href="#gaussian16">Gaussian16</a><a href="#crystal">Crystal</a><a href="https://github.com/juanjosepalacios/ANT">GitHub ↗</a></div></nav></header>
+<header><nav aria-label="Main navigation" class="wrap"><a class="brand" href="./">ANT<span aria-hidden="true" style="color:#8faaa0">.</span></a><div class="navlinks"><a href="#codes">Code</a><a href="#gaussian09">Gaussian09</a><a href="#gaussian16">Gaussian16</a><a href="#crystal">Crystal</a><a href="#ant-ui">ANT.UI</a><a href="https://github.com/juanjosepalacios/ANT">GitHub ↗</a></div></nav></header>
 <main class="wrap">
 <div class="hero"><p class="eyebrow">Atomistic NanoTransport</p><h1>Quantum transport.<span>From the atom up.</span></h1><p class="lead">ANT computes electrical current in atomically defined nanostructures by combining self-consistent electronic structure calculations, typically density functional theory, with Landauer transport and non-equilibrium Green’s functions.</p><a class="button primary" href="#codes">Explore the codes ↓</a><div class="hero-figures">
 <figure><img alt="Illustration of a molecular junction between gold electrodes connected to a battery" height="348" src="doc/images/proposals/gold-junction-battery.png" width="646"/><figcaption>Molecular junction between gold electrodes under applied bias</figcaption></figure>
@@ -59,6 +59,18 @@
 <div><h3>Requirements &amp; documentation</h3><p>Details of the code, installation requirements and documentation will be added here as they become available.</p><h3>Get the source</h3><p>Repository and release information will be announced here.</p></div>
 </article>
 </section>
+<section id="complementary-codes"><h2>Complementary codes</h2>
+<article class="code" id="ant-ui"><div><p class="eyebrow">Geometry and input preparation</p><h3>ANT.UI</h3>
+<p>ANT.UI is a Python graphical interface for building molecular junction geometries and preparing input files for ANT.Gaussian and Gaussian09/16. It provides an interactive 3D workflow to load electrodes and molecules, position them, select electronic-structure settings and generate calculation inputs.</p>
+<p>It exports Gaussian, ANT and XYZ files, with tools for sequential jobs and spin-orbit-coupling input preparation.</p>
+<p class="note">Complementary tool · MIT licence<br>Developed by Andrés Martinez-Garcia and Carlos Sabater, Universidad de Alicante.</p>
+<div class="actions"><a class="button primary" href="https://github.com/And3mg/ANT.UI">View repository ↗</a><a class="button" href="https://github.com/And3mg/ANT.UI/blob/master/ANT.UI_UserManual.pdf">User manual ↗</a></div></div>
+<div><h3>Requirements &amp; quick start</h3><p>Requires Python 3.8 or later. Desktop dependencies include NumPy, Matplotlib, CustomTkinter and Tkinter. Configure <code>USER_CONF.txt</code> with your ANT installation path and cluster submission settings before generating jobs.</p>
+<pre><code>git clone https://github.com/And3mg/ANT.UI.git
+cd ANT.UI
+pip install -r requirements.txt
+python ANT.UI.py</code></pre>
+<p class="note">On Linux, Tkinter may require a separate system package. Run generated calculations on a system with the required ANT and Gaussian installations; the GUI prepares their inputs.</p></div></article></section>
 <section><h2>Research &amp; contact</h2><p>ANT is developed in the context of research in atomistic electronic structure and quantum transport led by Juan José Palacios.</p><p><a href="https://members.ifimac.uam.es/atomelix/">AtomEliX research group ↗</a>  ·  <a href="mailto:juanjose.palacios@uam.es">Contact Juan José Palacios</a></p></section>
-</main><footer><div class="wrap"><span>ANT — Atomistic NanoTransport</span><span><a href="#gaussian09">ANT.Gaussian09</a>  ·  <a href="#gaussian16">ANT.Gaussian16</a>  ·  <a href="#crystal">ANT.Crystal</a></span></div></footer>
+</main><footer><div class="wrap"><span>ANT — Atomistic NanoTransport</span><span><a href="#gaussian09">ANT.Gaussian09</a>  ·  <a href="#gaussian16">ANT.Gaussian16</a>  ·  <a href="#crystal">ANT.Crystal</a>  ·  <a href="#ant-ui">ANT.UI</a></span></div></footer>
 </body></html>
